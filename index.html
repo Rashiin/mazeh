@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffb3cf">
+<title>Mazeh | A café menu by flavour</title>
+<meta name="description" content="Mazeh: a café menu you taste by touch. Drinks are liquid drops on a flavour map; slide between bitter and sweet to find yours.">
+<meta property="og:title" content="Mazeh"><meta property="og:description" content="Drinks are liquid drops on a flavour map. Slide between bitter and sweet to find yours."><meta property="og:type" content="website"><meta property="og:url" content="https://rashiin.github.io/mazeh/"><meta property="og:image" content="https://rashiin.github.io/mazeh/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ffb3cf'/><circle cx='13' cy='18' r='8' fill='%234a1f10'/><circle cx='22' cy='11' r='5' fill='%23e8a51c'/></svg>">
+<link rel="stylesheet" href="order.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="map" id="map" tabindex="0">
+    <canvas id="c"></canvas>
+    <div id="names" aria-hidden="true"></div>
+    <span class="ax t" data-t="light"></span><span class="ax b" data-t="strong"></span><span class="ax l" data-t="bitter"></span><span class="ax r" data-t="sweet"></span>
+    <i class="ring" id="ring"></i>
+  </section>
+  <header><h1 data-t="brand"></h1><div class="bar"><button data-list data-t="list"></button><button data-lang></button><button data-cart></button></div></header>
+  <div class="moods" id="moods" role="group"></div>
+  <section class="card" id="card" aria-live="polite"></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
